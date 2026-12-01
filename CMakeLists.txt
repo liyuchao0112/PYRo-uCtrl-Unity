@@ -63,15 +63,17 @@ target_sources(PYRo PRIVATE
         Component/Referee/fifo.c
         Component/Referee/pyro_referee.cpp
         Component/Image/pyro_image_drv.cpp
-        Component/IMU/imu_base_drv.cpp
+        Component/IMU/pyro_imu_raw_drv.cpp
         Component/IMU/BMI088/BMI088_driver.cpp
-        Component/INS/pyro_ins.cpp
+        Component/IMU/PolarisM1/pyro_polaris_m1_drv.cpp
+        Component/INS/pyro_ins_drv.cpp
         Component/INS/pyro_ins_attitude.cpp
         Component/Supercap/pyro_supercap_drv.cpp
         Component/SR/pyro_sonic_base_drv.cpp
         Component/SR/pyro_sr04_drv.cpp
         Component/SR/pyro_sr05_drv.cpp
         Component/SR/pyro_us100_drv.cpp
+        Component/STP23L/pyro_stp23l_drv.cpp
         Component/warning/pyro_warning_drv.cpp
 
         # --- Debug ---
@@ -81,6 +83,8 @@ target_sources(PYRo PRIVATE
 
         # --- Device ---
         Device/BMI088/BMI088_middleware.cpp
+        Device/PolarisM1/pyro_polaris_m1_can.cpp
+        Device/PolarisM1/pyro_polaris_m1_uart.cpp
         Component/Referee/UI/pyro_ui_drv.cpp
 
         Device/Buzzer/pyro_buzzer_drv.cpp
@@ -113,6 +117,7 @@ target_include_directories(PYRo PUBLIC
 
         # --- Device ---
         Device/BMI088
+        Device/PolarisM1
         Device/Buzzer
         Device/WS2812
 
@@ -133,6 +138,7 @@ target_include_directories(PYRo PUBLIC
         # --- Component ---
         Component/IMU
         Component/IMU/BMI088
+        Component/IMU/PolarisM1
         Component/INS
         Component/Motor
         Component/Powermeter
@@ -142,6 +148,7 @@ target_include_directories(PYRo PUBLIC
         Component/Shoot
         Component/Supercap
         Component/SR
+        Component/STP23L
         Component/Image
         Component/warning
 
